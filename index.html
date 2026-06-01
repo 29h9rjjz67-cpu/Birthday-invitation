@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Birthday Mission</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            margin-top: 150px;
+            background-color: #ffeef2;
+        }
+
+        button {
+            padding: 15px 30px;
+            font-size: 20px;
+            margin: 10px;
+            cursor: pointer;
+        }
+
+        #yes {
+            background-color: pink;
+            border: none;
+        }
+
+        #no {
+            background-color: lightgray;
+            border: none;
+            position: absolute;
+        }
+    </style>
+</head>
+<body>
+
+<h1>Will you accept your birthday mission? 🎂</h1>
+
+<button id="yes" onclick="accepted()">YES ❤️</button>
+<button id="no">NO 💔</button>
+
+<script>
+const noBtn = document.getElementById("no");
+
+noBtn.addEventListener("mouseover", () => {
+    const x = Math.random() * (window.innerWidth - 100);
+    const y = Math.random() * (window.innerHeight - 100);
+
+    noBtn.style.left = x + "px";
+    noBtn.style.top = y + "px";
+});
+
+function accepted() {
+    document.body.innerHTML =
+    "<h1>🎉 Mission Accepted 🎉</h1><p>See you at your birthday surprise!</p>";
+}
+</script>
+
+</body>
+</html>
